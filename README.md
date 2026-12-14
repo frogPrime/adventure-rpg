@@ -1,30 +1,89 @@
+![冒险刷子服 Adventure RPG](images/banner.png)
+
 # 冒险刷子服 | Adventure RPG
 
-Minecraft 1.21.1 + NeoForge 21.1.268 整合包，版本 v1.0。需要 Java 21。
+选一个职业，打首领解锁新世界，刷词缀装备，再去挑战更难的世界。支持多人联机，也能单人游玩。
 
-## 下载
+**Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 当前版本 v1.0**
 
-| 文件 | 给谁用 |
+### [下载整合包（108 MB）](https://github.com/frogPrime/adventure-rpg/releases/download/v1.0/AdventureRPG_v1.0.mrpack)
+
+用 PCL2、HMCL 或 Prism Launcher 导入就能玩，步骤见[安装](#安装)。
+
+## 主线
+
+任务书会从序章一路带到终局，共 25 章、399 个任务。维度有进度门槛，打赢对应的首领才能进去。
+
+![五幕主线：拓荒、秘境、深渊、终末、传奇](images/acts.png)
+
+## 职业
+
+每个玩家选一个职业，拿到专属被动，并能佩戴本职业的传奇饰品。天赋树不受职业限制，六棵都可以点。
+
+![六个职业和被动：战士、游侠、法师、召唤师、工程师、拓荒者](images/classes.png)
+
+| 职业 | 主要玩法 | 代表饰品 |
+| --- | --- | --- |
+| 战士 | 近战、吸血、护盾 | 剑气护手：命中时向前方斩出剑气 |
+| 游侠 | 弓弩、翻滚、暴击 | 穿云羽翎：箭矢贯穿目标身后的敌人 |
+| 法师 | 铁魔法、新生魔艺 | 回响法典：法术命中后再打出一次回响 |
+| 召唤师 | 召唤物、灵魂仆从、驯服生物 | 灵魂纽带：召唤物继承你的攻击力 |
+| 工程师 | TaCZ 枪械、机械动力、沉浸工程 | 雷链弹匣：子弹命中引发连锁闪电 |
+| 拓荒者 | 采矿、钓鱼、烹饪 | 矿脉之心：连锁采矿，还有几率翻倍 |
+
+## 刷装备
+
+- **盔甲套装**：78 套成套盔甲都有 2 件和 4 件套装效果。
+- **传奇装备**：改变玩法的职业饰品，从首领、怪潮、无尽之门和传奇宝匣里获得。
+- **独特武器共鸣**：57 把 Simply Swords 独特武器可以认主，各有专属效果。
+- **破限核心**：用掉落的通货一步步改词缀，做出自己想要的饰品。
+- **神化**：随机词缀、宝石和打孔，枪、法杖和法术书也能刷词条。
+
+## 终局
+
+![七只特别首领，六只各克制一个职业，万劫凋灵轮换六种机制](images/bosses.png)
+
+- **无尽之门 T1 到 T10**：一波接一波的强化敌人，阶数越高掉落越好。
+- **无限深渊**：每清一波就深入一层，怪物越来越强，成绩会进排行榜。
+- **特别首领**：七只，为毕业玩家准备，掉落 14 件机制饰品。
+- **每周首领**：每周轮换一位，本周首次击败有额外奖励。
+
+## 其他玩法
+
+- **怪潮之夜**：每隔 3 到 5 个夜晚，荒野里会来 4 波怪物，撑住就有奖励。
+- **变形**：击杀生物后获得它的形态，可以飞行、游泳或爬墙。
+- **厨房与酒馆**：做中国菜、酿酒，再接宴席订单换金币。
+- **经济**：金币只能靠冒险获得，可以逛商店、开店、玩扭蛋机。
+- **超大地形**：主世界高度上限 1024，山顶可达八百多格，配合远景模组能看得很远。
+
+## 跨年烟花秀
+
+元旦和春节各一场，每场 10 分钟，单朵烟花直径 50 到 90 格。管理员输入一条指令就能开始，不伤人，也不破坏地形。
+
+| 元旦 `/yanhua yuandan` | 春节 `/yanhua chunjie` |
 | --- | --- |
-| [AdventureRPG_v1.0.mrpack](https://github.com/frogPrime/adventure-rpg/releases/download/v1.0/AdventureRPG_v1.0.mrpack) | 第一次安装的玩家 |
-| [AdventureRPG_Update_All.zip](https://github.com/frogPrime/adventure-rpg/releases/download/v1.0/AdventureRPG_Update_All.zip) | 已经装过旧版、只想更新的人 |
+| ![元旦烟花预览，七彩配色](images/fireworks-newyear.png) | ![春节烟花预览，红金配色](images/fireworks-spring.png) |
 
-## 第一次安装
+上面两张是烟花编排的模拟预览图，不是游戏内截图。
 
-1. 下载 `AdventureRPG_v1.0.mrpack`。
+## 安装
+
+### 第一次安装
+
+1. 下载 [AdventureRPG_v1.0.mrpack](https://github.com/frogPrime/adventure-rpg/releases/download/v1.0/AdventureRPG_v1.0.mrpack)。
 2. 在 PCL2、HMCL 或 Prism Launcher 里选择导入整合包，选中这个文件。
 3. 启动器会从 Modrinth 下载大部分模组，等它下完再启动游戏。
 
-## 更新旧版
+### 更新旧版
 
 1. 先关掉游戏（服主还要关掉服务端），备份存档。
-2. 解压 `AdventureRPG_Update_All.zip`。
+2. 下载并解压 [AdventureRPG_Update_All.zip](https://github.com/frogPrime/adventure-rpg/releases/download/v1.0/AdventureRPG_Update_All.zip)（13 MB）。
 3. 玩家：把 `客户端_Client` 里的内容拖进游戏目录（和 `mods` 同级），全部覆盖。
 4. 服主：把 `服务端_Server` 里的内容拖进服务端根目录，全部覆盖。
 5. 按压缩包里的 `说明.txt` 删除需要删的旧文件，再重新启动。
 
-## 说明
+## 版权说明
 
-包内的第三方模组版权归各自作者所有，使用时请遵守它们各自的许可。模组作者如不希望自己的文件出现在这里，请提 issue，会移除。
+第三方模组的版权归各自作者所有，使用时请遵守它们各自的许可。模组作者如不希望自己的文件出现在这里，请提 issue，会移除。本页配图为本项目自制。
 
 本项目与 Mojang、Microsoft 无关。
